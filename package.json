@@ -1,0 +1,50 @@
+{
+  "name": "alumni-network-portal",
+  "version": "1.0.0",
+  "description": "SITER Academy Alumni Network Portal - A platform for alumni communication and event scheduling",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "nodemon server/index.js",
+    "client:dev": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js",
+    "install:all": "npm install && cd client && npm install",
+    "db:setup": "node server/database/setup.js",
+    "db:seed": "node server/database/seed.js"
+  },
+  "keywords": [
+    "alumni",
+    "network",
+    "portal",
+    "siter",
+    "academy",
+    "fullstack"
+  ],
+  "author": "SITER Academy Fullstack Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "express-validator": "^7.0.1",
+    "multer": "^1.4.5-lts.1",
+    "sqlite3": "^5.1.6",
+    "marked": "^9.1.6",
+    "sanitize-html": "^2.11.0",
+    "dotenv": "^16.3.1",
+    "express-session": "^1.17.3",
+    "connect-sqlite3": "^0.9.13",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
